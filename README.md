@@ -7,13 +7,13 @@
 
 
 
-- 👨‍💻 All of my projects are available at [https://hafiz-muhammad-farhan.vercel.app](https://hafiz-muhammad-farhan.vercel.app)
+- 👨‍💻 All of my projects are available at [https://farhandev.vercel.app](https://farhandev.vercel.app)
 
 - 💬 Ask me about **React, Next.js, Express.js**
 
 - 🤝 I’m available to collaborate on **React, Next.js, Express.js, and MERN Stack projects**
 
-- 📫 How to reach me **muhammadfarhan3789076@gmail.com**
+- 📫 How to reach me **farhan.merndev@gmail.com**
 
 - ⚡ Fun fact: **I can write clean, reusable code faster than I can decide what to eat for lunch! 🍕💻**
 
