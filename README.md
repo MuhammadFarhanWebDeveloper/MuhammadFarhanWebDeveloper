@@ -7,13 +7,13 @@
 
 
 
-- 👨‍💻 All of my projects are available at [https://farhandev.vercel.app](https://farhandev.vercel.app)
+- 👨‍💻 All of my projects are available at [https://farhantechsolutions.com](https://farhantechsolutions.com)
 
 - 💬 Ask me about **React, Next.js, Express.js**
 
 - 🤝 I’m available to collaborate on **React, Next.js, Express.js, and MERN Stack projects**
 
-- 📫 How to reach me **farhan.merndev@gmail.com**
+- 📫 How to reach me **farhan@farhantechsolutions.com**
 
 - ⚡ Fun fact: **I can write clean, reusable code faster than I can decide what to eat for lunch! 🍕💻**
 
@@ -36,8 +36,8 @@
 
 <h3 align="left">🌐 Connect with me:</h3>
 <p align="left">
-  <a href="https://fb.com/muhammadfarhanwebdev" target="blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:farhan.merndev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://fb.com/farhantechsol" target="blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="mailto:farhan@farhantechsolutions.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
