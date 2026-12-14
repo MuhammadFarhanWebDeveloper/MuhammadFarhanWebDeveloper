@@ -1,57 +1,157 @@
-<h1 align="center">Hi 👋, I'm Farhan</h1>
-<h3 align="center">A passionate MERN Stack developer from Pakistan</h3>
+<!--
+  PROFILE README
+  1. Replace YOUR_GITHUB_USERNAME in the GitHub stats and streak image URLs.
+  2. Remove any technology badge that doesn't reflect your actual experience.
+  3. Keep the "Currently building" section updated as your projects evolve.
+-->
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=4BF798&center=true&width=435&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+Node.js+%7C+MongoDB;Always+learning+something+new!" alt="Typing SVG" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,50:172554,100:2563EB&height=220&section=header&text=Farhan&fontSize=64&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=FULL-STACK%20DEVELOPER%20%7C%20BUILDING%20FOR%20THE%20WEB&descSize=16&descAlignY=58&descColor=C7D2FE"
+    alt="Farhan — Full-Stack Developer"
+    width="100%"
+  />
 </p>
 
+<h3 align="center">
+  Building useful things for the web, one line of code at a time.
+</h3>
 
-
-- 👨‍💻 All of my projects are available at [https://farhantechsolutions.com](https://farhantechsolutions.com)
-
-- 💬 Ask me about **React, Next.js, Express.js**
-
-- 🤝 I’m available to collaborate on **React, Next.js, Express.js, and MERN Stack projects**
-
-- 📫 How to reach me **farhan@farhantechsolutions.com**
-
-- ⚡ Fun fact: **I can write clean, reusable code faster than I can decide what to eat for lunch! 🍕💻**
-
----
-
-<h3 align="center">🌟 My Tech Stack 🌟</h3>
 <p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
-  <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
-  <a href="https://reactjs.org/" target="_blank"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" /></a>
-  <a href="https://nextjs.org/" target="_blank"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" /></a>
-  <a href="https://nodejs.org/" target="_blank"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /></a>
-  <a href="https://redux-toolkit.js.org/" target="_blank"><img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
-</a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=650&height=45&lines=Full-Stack+Web+Developer;Next.js+%7C+React+%7C+TypeScript;Turning+ideas+into+working+applications;Currently+exploring+AI+%26+RAG"
+    alt="Typing introduction"
+  />
 </p>
 
-
-<h3 align="left">🌐 Connect with me:</h3>
-<p align="left">
-  <a href="https://fb.com/farhantechsol" target="blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="mailto:farhan@farhantechsolutions.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p align="center">
+  <a href="https://farhantechsolutions.com">
+    <img src="https://img.shields.io/badge/Portfolio-farhantechsolutions.com-0D1117?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio" />
+  </a>
+  <a href="mailto:farhan@farhantechsolutions.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <a href="https://fb.com/farhantechsol">
+    <img src="https://img.shields.io/badge/Facebook-Connect-0D1117?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
+  </a>
 </p>
 
 ---
 
-<h3 align="left">🚀 What I Offer</h3>
-<ul>
-  <li>Full-stack development using the MERN stack</li>
-  <li>Responsive and mobile-first web design</li>
-  <li>Frontend development with React and Next.js</li>
-  <li>Backend development with Node.js and Express</li>
-  <li>API integration and development</li>
-  <li>Collaboration on exciting new projects</li>
-</ul>
+## 👨‍💻 About Me
+
+I'm **Farhan**, a full-stack developer from **Pakistan** who enjoys building modern web applications and solving practical problems with code.
+
+I work across the frontend and backend, from crafting responsive interfaces to designing APIs and data models. I care about writing maintainable code, understanding how things work under the hood, and building products that are genuinely useful.
+
+- 🌱 **Currently exploring:** AI application development, LangChain, RAG, embeddings, and vector databases.
+- 💡 **Interested in:** Full-stack engineering, application architecture, and useful developer tools.
+- 🤝 **Open to:** Meaningful collaborations and interesting web development projects.
+- 🌐 **Portfolio:** [farhantechsolutions.com](https://farhantechsolutions.com)
 
 ---
 
-<p align="center">💡 "The best way to predict the future is to code it!"</p>
+## ⚙️ Technologies & Tools
+
+### Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+### Backend & Database
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+
+### Tools & Exploring
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+</p>
+
+---
+
+## 🧭 What I'm Focused On
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 Full-Stack Development</h3>
+      <p>Building complete web applications with thoughtful user experiences, reliable backend logic, APIs, authentication, and well-structured databases.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI Application Development</h3>
+      <p>Learning to build AI-powered features with large language models, retrieval-augmented generation, embeddings, and vector search.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub at a Glance
+
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=A78BFA&include_all_commits=true"
+    alt="Farhan's GitHub statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&langs_count=6"
+    alt="Most used programming languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F8FAFC&sideNums=F8FAFC"
+    alt="GitHub contribution streak"
+    width="70%"
+  />
+</p>
+
+---
+
+## 📫 Let's Connect
+
+Have an interesting idea, want to collaborate, or just want to talk about development? Feel free to reach out.
+
+<p align="center">
+  <a href="https://farhantechsolutions.com">
+    <img src="https://img.shields.io/badge/Visit%20my%20website-080D18?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Website" />
+  </a>
+  <a href="mailto:farhan@farhantechsolutions.com">
+    <img src="https://img.shields.io/badge/Send%20an%20email-080D18?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <a href="https://fb.com/farhantechsol">
+    <img src="https://img.shields.io/badge/Find%20me%20on%20Facebook-080D18?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Always building. Always learning. Always improving."</i>
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:080D18&height=110&section=footer"
+    alt="Decorative footer"
+    width="100%"
+  />
+</p>
