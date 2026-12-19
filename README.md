@@ -139,7 +139,7 @@ Have an interesting idea, want to collaborate, or just want to talk about develo
   <a href="mailto:farhan@farhantechsolutions.com">
     <img src="https://img.shields.io/badge/Send%20an%20email-080D18?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
-  <a href="https://fb.com/farhantechsol">
+  <a href="https://fb.com/farhantechsolutions">
     <img src="https://img.shields.io/badge/Find%20me%20on%20Facebook-080D18?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
   </a>
 </p>
