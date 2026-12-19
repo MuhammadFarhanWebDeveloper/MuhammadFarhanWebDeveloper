@@ -31,7 +31,7 @@
   <a href="mailto:farhan@farhantechsolutions.com">
     <img src="https://img.shields.io/badge/Email-Contact%20me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
-  <a href="https://fb.com/farhantechsol">
+  <a href="https://fb.com/farhantechsolutions">
     <img src="https://img.shields.io/badge/Facebook-Connect-0D1117?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" />
   </a>
 </p>
