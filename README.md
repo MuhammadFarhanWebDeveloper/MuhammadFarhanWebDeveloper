@@ -108,19 +108,19 @@ I work across the frontend and backend, from crafting responsive interfaces to d
 <p align="center">
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=MuhammadFarhanWebDeveloper&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=A78BFA&include_all_commits=true"
+    src="https://github-readme-stats.vercel.app/api?username=farhantechsolutions&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=A78BFA&include_all_commits=true"
     alt="Farhan's GitHub statistics"
   />
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadFarhanWebDeveloper&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&langs_count=6"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhantechsolutions&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&langs_count=6"
     alt="Most used programming languages"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=MuhammadFarhanWebDeveloper&hide_border=true&background=0D1117&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F8FAFC&sideNums=F8FAFC"
+    src="https://streak-stats.demolab.com?user=farhantechsolutions&hide_border=true&background=0D1117&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=F8FAFC&sideNums=F8FAFC"
     alt="GitHub contribution streak"
     width="70%"
   />
